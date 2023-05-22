@@ -1,0 +1,1 @@
+_Insert text here describing the destruction animation pipeline_
